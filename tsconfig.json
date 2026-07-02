@@ -1,0 +1,15 @@
+{
+  "files": [],
+  "references": [
+    { "path": "./packages/types" },
+    { "path": "./packages/utils" },
+    { "path": "./packages/client" },
+    { "path": "./packages/workflow" },
+    { "path": "./packages/execution" },
+    { "path": "./packages/queue" },
+    { "path": "./packages/assets" },
+    { "path": "./packages/registry" },
+    { "path": "./packages/cli" },
+    { "path": "./apps/playground" }
+  ]
+}

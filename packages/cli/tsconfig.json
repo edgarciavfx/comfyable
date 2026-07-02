@@ -1,0 +1,19 @@
+{
+  "extends": "../../tsconfig.base.json",
+  "compilerOptions": {
+    "outDir": "./dist",
+    "rootDir": "./src",
+    "tsBuildInfoFile": "./dist/tsconfig.tsbuildinfo"
+  },
+  "include": ["src/**/*"],
+  "exclude": ["dist", "node_modules", "**/*.test.ts"],
+  "references": [
+    { "path": "../assets" },
+    { "path": "../client" },
+    { "path": "../execution" },
+    { "path": "../queue" },
+    { "path": "../registry" },
+    { "path": "../utils" },
+    { "path": "../workflow" }
+  ]
+}
