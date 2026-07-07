@@ -50,9 +50,21 @@ importers:
 
   apps/playground:
     dependencies:
+      '@comfyable/assets':
+        specifier: workspace:*
+        version: link:../../packages/assets
       '@comfyable/client':
         specifier: workspace:*
         version: link:../../packages/client
+      '@comfyable/execution':
+        specifier: workspace:*
+        version: link:../../packages/execution
+      '@comfyable/queue':
+        specifier: workspace:*
+        version: link:../../packages/queue
+      '@comfyable/types':
+        specifier: workspace:*
+        version: link:../../packages/types
 
   packages/assets:
     dependencies:
@@ -62,6 +74,9 @@ importers:
       '@comfyable/types':
         specifier: workspace:*
         version: link:../types
+      '@comfyable/utils':
+        specifier: workspace:*
+        version: link:../utils
 
   packages/cli:
     dependencies:
@@ -104,6 +119,9 @@ importers:
       '@comfyable/types':
         specifier: workspace:*
         version: link:../types
+      '@comfyable/utils':
+        specifier: workspace:*
+        version: link:../utils
 
   packages/queue:
     dependencies:

@@ -8,5 +8,5 @@ export default defineConfig({
   sourcemap: true,
   clean: true,
   treeshake: true,
-  banner: { js: "#!/usr/bin/env node" },
+  tsconfig: "./tsconfig.build.json",
 });

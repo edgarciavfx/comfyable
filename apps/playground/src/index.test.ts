@@ -1,8 +1,13 @@
 import { describe, expect, it } from "vitest";
-import { packageName } from "@comfyable/client";
+import { Client } from "@comfyable/client";
 
 describe("playground", () => {
-  it("resolves the client package", () => {
-    expect(packageName).toBe("@comfyable/client");
+  it("constructs a Client with an explicit clientId", () => {
+    const client = new Client({
+      baseUrl: "http://127.0.0.1:8188",
+      clientId: "playground-test",
+    });
+    expect(client.clientId).toBe("playground-test");
+    expect(client.baseUrl).toBe("http://127.0.0.1:8188");
   });
 });

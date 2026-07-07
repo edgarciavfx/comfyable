@@ -7,5 +7,11 @@
   },
   "include": ["src/**/*"],
   "exclude": ["dist", "node_modules"],
-  "references": [{ "path": "../../packages/client" }]
+  "references": [
+    { "path": "../../packages/assets" },
+    { "path": "../../packages/client" },
+    { "path": "../../packages/execution" },
+    { "path": "../../packages/queue" },
+    { "path": "../../packages/types" }
+  ]
 }

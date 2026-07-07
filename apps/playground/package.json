@@ -12,6 +12,10 @@
     "lint": "eslint src"
   },
   "dependencies": {
-    "@comfyable/client": "workspace:*"
+    "@comfyable/assets": "workspace:*",
+    "@comfyable/client": "workspace:*",
+    "@comfyable/execution": "workspace:*",
+    "@comfyable/queue": "workspace:*",
+    "@comfyable/types": "workspace:*"
   }
 }

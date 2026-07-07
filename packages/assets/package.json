@@ -29,6 +29,7 @@
   },
   "dependencies": {
     "@comfyable/client": "workspace:*",
-    "@comfyable/types": "workspace:*"
+    "@comfyable/types": "workspace:*",
+    "@comfyable/utils": "workspace:*"
   }
 }
